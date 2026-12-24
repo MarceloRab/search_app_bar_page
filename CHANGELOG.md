@@ -1,5 +1,9 @@
 # Changelog
 
+## [5.1.4-rc.1]
+
+- Fix: SearchAppBarPage now correctly handles screen width changes by updating `maxWidthHeaderSearch` + error fix - `!_debugLocked': is not true` caused by Get.back() in PopScope.
+
 ## [4.4.4]
 
 - Fix: SearchAppBarPage now correctly handles screen width changes by updating `maxWidthHeaderSearch` + error fix - `!_debugLocked': is not true` caused by Get.back() in PopScope.
