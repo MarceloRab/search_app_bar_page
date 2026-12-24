@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:search_app_bar_page/src/search_app_bar_page/controller/get_stream_controller.dart';
 import 'package:search_app_bar_page/src/search_app_bar_page/controller/utils/functions.dart';

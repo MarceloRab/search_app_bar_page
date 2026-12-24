@@ -1,7 +1,8 @@
 name: search_app_bar_page
 description: A search page built for minimal work and good performance. Enjoy.
-#version: 5.1.4-rc.1
-version: 4.4.4
+version: 5.1.4-rc.1
+#version: 4.4.4
+publish_to: "none"
 homepage: https://github.com/MarceloRab/search_app_bar_page
 
 environment:
@@ -11,9 +12,14 @@ dependencies:
   diacritic: ">=0.1.5 <1.0.0"
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
 
-  get: ^4.7.3
+  #get: ^4.7.3
   #get: ^5.0.0-release-candidate-9.3.2
+  get:
+    git:
+      url: https://github.com/jonataslaw/getx.git
+      ref: a294d2fbfc65856ca1da1bd37e5018e778e8939a
   meta: ">=1.7.0 <2.0.0"
 
   #connectivity: ">=3.0.6 <4.0.0"

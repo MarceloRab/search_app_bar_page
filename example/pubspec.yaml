@@ -25,10 +25,15 @@ dependencies:
   diacritic: ^0.1.3
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  get: "5.0.0-release-candidate-9.3.2"
+  #get: "5.0.0-release-candidate-9.3.2"
+  get:
+    git:
+      url: https://github.com/jonataslaw/getx.git
+      ref: a294d2fbfc65856ca1da1bd37e5018e778e8939a
 
   search_app_bar_page:
     path: ../

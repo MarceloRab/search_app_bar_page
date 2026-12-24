@@ -2,7 +2,7 @@
 //import 'package:diacritic/diacritic.dart';
 
 import 'package:diacritic/diacritic.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:search_app_bar_page/search_app_bar_page.dart';
 
@@ -690,11 +690,11 @@ void changeAuth() {
 class TestGetStreamPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    return WillPopScope(
-      onWillPop: () {
+    return PopScope(
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) return;
         Get.find<Test2Controller>().changeAuth = false;
         Get.find<Test2Controller>().rxList.clear();
-        return Future.value(true);
       },
 
       /// Have a Scaffold

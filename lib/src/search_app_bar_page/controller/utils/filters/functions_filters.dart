@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:diacritic/diacritic.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 typedef Filter<T> = bool Function(T test, String? query);
 typedef SortList<T> = int Function(T a, T b);
